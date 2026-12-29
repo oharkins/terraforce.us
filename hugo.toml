@@ -1,0 +1,63 @@
+baseURL = 'https://terraforce.us/'
+defaultContentLanguage = 'en'
+title = 'Terraforce'
+enableRobotsTXT = true
+
+disableKinds = ['taxonomy', 'term', 'rss']
+
+[params]
+  description = 'terraforce.us — Ogdens Site'
+  themeColor = '#1c2b24'
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[minify]
+  disableXML = true
+
+[module]
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+  [[module.mounts]]
+    source = 'data'
+    target = 'data'
+  [[module.mounts]]
+    source = 'layouts'
+    target = 'layouts'
+  [[module.mounts]]
+    source = 'i18n'
+    target = 'i18n'
+  [[module.mounts]]
+    source = 'archetypes'
+    target = 'archetypes'
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'static'
+    target = 'static'
+
+[deployment]
+  invalidateCDN = true
+  maxDeletes = -1
+  workers = 10
+
+  [[deployment.targets]]
+    name = 'production'
+    url = 's3://terraforce.us?region=us-east-1'
+    cloudFrontDistributionID = 'REPLACE_ME'
+
+  [[deployment.matchers]]
+    pattern = '^.+\\.(css|js)$'
+    cacheControl = 'max-age=31536000, no-transform, public'
+    gzip = true
+
+  [[deployment.matchers]]
+    pattern = '^.+\\.(png|jpg|jpeg|gif|svg|webp|woff2)$'
+    cacheControl = 'max-age=31536000, no-transform, public'
+
+  [[deployment.matchers]]
+    pattern = '^.+\\.(html|xml|json)$'
+    cacheControl = 'max-age=300, must-revalidate'
+    gzip = true
