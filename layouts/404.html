@@ -1,0 +1,12 @@
+{{ define "main" }}
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Page not found</p>
+        <h1>This page could not be found</h1>
+        <div class="rule" aria-hidden="true"></div>
+        <p><a href="{{ "/" | relURL }}">Back to {{ site.Title }}</a></p>
+      </div>
+    </div>
+  </section>
+{{ end }}

@@ -1,0 +1,61 @@
+name: Hugo Build and Deploy to S3
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: hugo-deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  HUGO_VERSION: '0.166.0'
+
+jobs:
+  build:
+    name: Build and Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Install Hugo
+        run: |
+          archive="hugo_withdeploy_${HUGO_VERSION}_Linux-64bit.tar.gz"
+          wget -q "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/${archive}"
+          tar -xzf "${archive}" hugo
+          sudo mv hugo /usr/local/bin/hugo
+          hugo version
+
+      - name: Build
+        run: hugo --gc --minify
+
+      - name: Verify homepage
+        run: |
+          test -f public/index.html || { echo "missing public/index.html"; exit 1; }
+          test -f public/404.html || { echo "missing public/404.html"; exit 1; }
+          test -f public/favicon.svg || { echo "missing public/favicon.svg"; exit 1; }
+          grep -q 'Terraforce' public/index.html || { echo "missing Terraforce title"; exit 1; }
+          echo "OK: homepage, 404, and favicon built"
+
+      - name: Configure AWS credentials
+        if: github.event_name != 'pull_request'
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-region: us-east-1
+          role-to-assume: arn:aws:iam::ACCOUNT_ID:role/terraforce.us_Deployment_Role
+          role-duration-seconds: 3600
+          role-skip-session-tagging: true
+
+      - name: Deploy to S3 and CloudFront
+        if: github.event_name != 'pull_request'
+        run: hugo deploy --target production --invalidateCDN --maxDeletes -1 --logLevel info

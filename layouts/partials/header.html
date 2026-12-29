@@ -1,0 +1,11 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ cond .IsHome "#top" ("/" | relURL) }}" aria-label="{{ site.Title }} — home">
+      {{ partial "monogram.html" . }}
+      <span class="brand-text">
+        <span class="brand-name">{{ site.Title }}</span>
+        <span class="brand-sub">terraforce.us</span>
+      </span>
+    </a>
+  </div>
+</header>

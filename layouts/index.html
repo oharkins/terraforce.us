@@ -1,0 +1,13 @@
+{{ define "main" }}
+  {{- $hero := .Params.hero | default dict }}
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <h1 id="hero-title">{{ $hero.heading | default site.Title }}</h1>
+      <div class="rule" aria-hidden="true"></div>
+      {{- with $hero.lead }}<p class="hero-lead">{{ . }}</p>{{ end }}
+      {{- with .Content }}
+        <div class="hero-body">{{ . }}</div>
+      {{- end }}
+    </div>
+  </section>
+{{ end }}
