@@ -1,0 +1,10 @@
+{{- $url := . -}}
+{{- if or (not $url) (eq $url "/") -}}
+  {{- "/" | relURL -}}
+{{- else if strings.HasSuffix $url ".html" -}}
+  {{- $url | relURL -}}
+{{- else if strings.HasSuffix $url "/" -}}
+  {{- printf "%sindex.html" $url | relURL -}}
+{{- else -}}
+  {{- printf "%s/index.html" $url | relURL -}}
+{{- end -}}

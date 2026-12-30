@@ -10,8 +10,8 @@
         </p>
         <p class="hero-address">{{ site.Params.address }}</p>
         <p class="hero-actions">
-          <a class="button button-ghost" href="{{ "/services/" | relURL }}">See services</a>
-          <a class="button button-ghost" href="{{ "/contact/" | relURL }}">Contact</a>
+          <a class="button button-ghost" href="{{ partial "live-url.html" "/services/" }}">See services</a>
+          <a class="button button-ghost" href="{{ partial "live-url.html" "/contact/" }}">Contact</a>
         </p>
       </div>
       <div class="hero-logo">
@@ -38,9 +38,9 @@
       <div class="card-grid">
         {{- range sort (site.GetPage "/services").Pages "Weight" }}
           <article class="card">
-            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            <h3><a href="{{ partial "live-url.html" .RelPermalink }}">{{ .Title }}</a></h3>
             <p>{{ .Description }}</p>
-            <p><a href="{{ .RelPermalink }}">Read more</a></p>
+            <p><a href="{{ partial "live-url.html" .RelPermalink }}">Read more</a></p>
           </article>
         {{- end }}
       </div>
@@ -53,15 +53,15 @@
         <p class="eyebrow">Service area</p>
         <h2>Billings and about 200 miles out</h2>
         <p>Terraforce works in Billings, Montana, and within about 200 miles of Billings. Nearby towns inside that radius include Laurel, Lockwood, Shepherd, Huntley, Columbus, Red Lodge, Roundup, Miles City, Bozeman, Cody, and Sheridan.</p>
-        <p><a class="button" href="{{ "/service-area/" | relURL }}">Service area</a></p>
+        <p><a class="button" href="{{ partial "live-url.html" "/service-area/" }}">Service area</a></p>
       </div>
       <div>
         <p class="eyebrow">From the blog</p>
         {{- with site.GetPage "/blog" }}
           {{- range first 1 .Pages }}
-            <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+            <h2><a href="{{ partial "live-url.html" .RelPermalink }}">{{ .Title }}</a></h2>
             <p>{{ .Description }}</p>
-            <p><a class="button button-ghost" href="{{ "/blog/" | relURL }}">Read the blog</a></p>
+            <p><a class="button button-ghost" href="{{ partial "live-url.html" "/blog/" }}">Read the blog</a></p>
           {{- end }}
         {{- end }}
       </div>

@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Call Terraforce Excavation at (406) 281-2373, visit 5900 Vandaveer Rd, Billings, MT 59101, or check posted hours."
+description: "Call Terraforce Excavation any time at (406) 281-2373. Emergency call-out is available for rapid response. Address: 5900 Vandaveer Rd, Billings, MT 59101."
 layout: "contact"
 ---
 

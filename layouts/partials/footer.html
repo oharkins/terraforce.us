@@ -5,14 +5,13 @@
       <p class="footer-area">{{ site.Params.serviceArea }}</p>
       <p class="footer-contact">
         <a href="{{ site.Params.phoneHref | safeURL }}">{{ site.Params.phone }}</a><br>
-        {{ site.Params.address }}<br>
-        <a href="{{ "/contact/#hours" | relURL }}">Hours</a>
+        {{ site.Params.address }}
       </p>
     </div>
     <nav class="footer-nav" aria-label="Footer">
       <ul>
         {{- range site.Menus.main }}
-          <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+          <li><a href="{{ partial "live-url.html" .URL }}">{{ .Name }}</a></li>
         {{- end }}
       </ul>
     </nav>

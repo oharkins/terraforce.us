@@ -198,18 +198,6 @@ a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
 .plain-links { padding-left: 1.2em; }
 .contact-block { margin: 0 0 24px; }
 .contact-address { font-size: 1.1rem; }
-.hours-block { margin: 18px 0 0; }
-.hours-heading {
-  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
-  margin: 0 0 8px;
-}
-.hours-list { list-style: none; margin: 0; padding: 0; }
-.hours-list li { margin: 0 0 4px; }
-.hours-day { font-weight: 700; }
-.contact-block .hours-heading { color: var(--red-dark); }
-.site-footer .hours-heading { color: var(--earth-light); }
-.site-footer .hours-list { color: var(--silver); }
-.site-footer .hours-day { color: var(--white); }
 
 .site-footer {
   background: var(--black-deep); color: var(--silver);
