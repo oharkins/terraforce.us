@@ -11,7 +11,7 @@
     <nav class="footer-nav" aria-label="Footer">
       <ul>
         {{- range site.Menus.main }}
-          <li><a href="{{ partial "live-url.html" .URL }}">{{ .Name }}</a></li>
+          <li><a href="{{ .URL }}">{{ .Name }}</a></li>
         {{- end }}
       </ul>
     </nav>

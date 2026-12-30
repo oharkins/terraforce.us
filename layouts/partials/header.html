@@ -12,9 +12,8 @@
       <ul>
         {{- $here := .RelPermalink }}
         {{- range site.Menus.main }}
-          {{- $pretty := .URL }}
-          {{- $url := partial "live-url.html" $pretty }}
-          {{- $active := or (eq $here $pretty) (and (ne $pretty "/") (strings.HasPrefix $here $pretty)) }}
+          {{- $url := .URL }}
+          {{- $active := or (eq $here $url) (and (ne $url "/") (strings.HasPrefix $here $url)) }}
           <li>
             <a href="{{ $url }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
           </li>

@@ -5,7 +5,7 @@
         {{- if eq .Section "blog" }}
           <p class="eyebrow">Blog</p>
         {{- else if eq .Section "services" }}
-          <p class="eyebrow"><a href="{{ partial "live-url.html" "/services/" }}">Services</a></p>
+          <p class="eyebrow"><a href="{{ "/services/" | relURL }}">Services</a></p>
         {{- else }}
           <p class="eyebrow">{{ site.Params.publicName }}</p>
         {{- end }}
@@ -18,9 +18,9 @@
         {{ .Content }}
       </div>
       {{- if eq .Section "services" }}
-        <p class="page-back"><a href="{{ partial "live-url.html" "/services/" }}">All services</a></p>
+        <p class="page-back"><a href="{{ "/services/" | relURL }}">All services</a></p>
       {{- else if eq .Section "blog" }}
-        <p class="page-back"><a href="{{ partial "live-url.html" "/blog/" }}">All posts</a></p>
+        <p class="page-back"><a href="{{ "/blog/" | relURL }}">All posts</a></p>
       {{- end }}
     </div>
   </article>
