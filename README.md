@@ -7,16 +7,16 @@ Terraforce Excavation. Built with [Hugo](https://gohugo.io/).
 | URL | Source | Purpose |
 | --- | --- | --- |
 | `/` | `content/_index.md` | Homepage |
-| `/services/` | `content/services/_index.md` | Services overview |
-| `/services/foundations/` | `content/services/foundations.md` | Foundations |
-| `/services/septic/` | `content/services/septic.md` | Septic |
-| `/services/material-transport/` | `content/services/material-transport.md` | Material transport |
-| `/services/dirt-work/` | `content/services/dirt-work.md` | Dirt and heavy-equipment work |
-| `/about/` | `content/about.md` | Owner and company |
-| `/service-area/` | `content/service-area.md` | Billings and 200-mile area |
-| `/blog/` | `content/blog/_index.md` | Blog list |
-| `/blog/welcome/` | `content/blog/welcome.md` | First blog post |
-| `/contact/` | `content/contact.md` | Phone, address, hours, and how to request work |
+| `/services/index.html` | `content/services/_index.md` | Services overview |
+| `/services/foundations/index.html` | `content/services/foundations.md` | Foundations |
+| `/services/septic/index.html` | `content/services/septic.md` | Septic |
+| `/services/material-transport/index.html` | `content/services/material-transport.md` | Material transport |
+| `/services/dirt-work/index.html` | `content/services/dirt-work.md` | Dirt and heavy-equipment work |
+| `/about/index.html` | `content/about.md` | Owner and company |
+| `/service-area/index.html` | `content/service-area.md` | Billings and 200-mile area |
+| `/blog/index.html` | `content/blog/_index.md` | Blog list |
+| `/blog/welcome/index.html` | `content/blog/welcome.md` | First blog post |
+| `/contact/index.html` | `content/contact.md` | Phone, address, and how to request work |
 
 ## Local development
 

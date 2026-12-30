@@ -13,9 +13,9 @@
         <div class="card-grid">
           {{- range sort .Pages "Weight" }}
             <article class="card">
-              <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+              <h2><a href="{{ partial "live-url.html" .RelPermalink }}">{{ .Title }}</a></h2>
               <p>{{ .Description }}</p>
-              <p><a href="{{ .RelPermalink }}">Read more</a></p>
+              <p><a href="{{ partial "live-url.html" .RelPermalink }}">Read more</a></p>
             </article>
           {{- end }}
         </div>
@@ -23,12 +23,12 @@
         <div class="post-list">
           {{- range .Pages }}
             <article class="card">
-              <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+              <h2><a href="{{ partial "live-url.html" .RelPermalink }}">{{ .Title }}</a></h2>
               {{- if not .Date.IsZero }}
                 <p class="post-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>
               {{- end }}
               <p>{{ .Description }}</p>
-              <p><a href="{{ .RelPermalink }}">Read the post</a></p>
+              <p><a href="{{ partial "live-url.html" .RelPermalink }}">Read the post</a></p>
             </article>
           {{- end }}
         </div>

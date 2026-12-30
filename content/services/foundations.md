@@ -1,11 +1,13 @@
 ---
 title: "Foundations"
-description: "Foundation excavation, a level base, drainage, and backfill from Terraforce Excavation."
+description: "Foundation excavation, leveling, drainage, and backfill for homes, shops, and garages around Billings."
 weight: 10
 ---
 
-A foundation job starts with the ground. The hole has to be dug, the base has to be level, water has to have a way off the site, and the excavation has to be backfilled when that part of the work is done.
+If you are putting up a house, garage, or shop, the foundation work starts in the dirt. Terraforce Excavation digs the hole, levels the base, gives water a way off the site, and backfills when that part of the job is done.
 
-Terraforce Excavation does that foundation dirt work for a house, garage, shop, or similar building in Billings, Montana, and within about 200 miles of Billings. The work is excavation and site preparation. It is not engineering, and it is not concrete.
+That is the ground work a building sits on. A low spot, a wet hole, or a base that is out of level will show up later in the build, so the dig, the grade, and the drainage have to be handled before anything else goes in.
 
-If you have a foundation job, call [(406) 281-2373](tel:+14062812373) and say what you are building, where the site is, and what you need dug or prepared.
+This work is for property owners in Billings, Montana, and within about 200 miles of Billings. Nearby towns in that area include Laurel, Lockwood, Shepherd, Huntley, Columbus, and Red Lodge.
+
+Call [(406) 281-2373](tel:+14062812373) and tell us what you are building, where the site is, and what needs to be dug or prepared.

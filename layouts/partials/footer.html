@@ -7,12 +7,11 @@
         <a href="{{ site.Params.phoneHref | safeURL }}">{{ site.Params.phone }}</a><br>
         {{ site.Params.address }}
       </p>
-      {{ partial "hours.html" . }}
     </div>
     <nav class="footer-nav" aria-label="Footer">
       <ul>
         {{- range site.Menus.main }}
-          <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+          <li><a href="{{ partial "live-url.html" .URL }}">{{ .Name }}</a></li>
         {{- end }}
       </ul>
     </nav>

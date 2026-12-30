@@ -4,7 +4,7 @@ Instructions for agents working on the terraforce.us site.
 
 ## What the site is
 
-terraforce.us is the Terraforce Excavation site, a static site built with Hugo. The public name is Terraforce Excavation. The owner is Ogden Harkins. Published contact details are the owner-provided phone, street address, and hours in `hugo.toml`. Do not invent an email address or other facts that were not provided.
+terraforce.us is the Terraforce Excavation site, a static site built with Hugo. The public name is Terraforce Excavation. The owner is Ogden Harkins. Published contact details are the owner-provided phone and street address in `hugo.toml`. People can call any time, and Terraforce offers emergency call-out. Inner pages are linked as `index.html` files because this CloudFront setup does not serve directory URLs. Do not invent an email address or other facts that were not provided.
 
 ## How the Hugo site is laid out
 

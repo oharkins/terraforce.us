@@ -7,13 +7,14 @@
   <title>{{ $title }}</title>
   <meta name="description" content="{{ $description }}">
   <meta name="theme-color" content="{{ site.Params.themeColor }}">
-  <link rel="canonical" href="{{ .Permalink }}">
+  {{- $pageURL := partial "live-url.html" .RelPermalink | absURL }}
+  <link rel="canonical" href="{{ $pageURL }}">
 
   <meta property="og:type" content="{{ cond (eq .Section "blog") "article" "website" }}">
   <meta property="og:site_name" content="{{ site.Params.publicName | default site.Title }}">
   <meta property="og:title" content="{{ $title }}">
   <meta property="og:description" content="{{ $description }}">
-  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:url" content="{{ $pageURL }}">
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
