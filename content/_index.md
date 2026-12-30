@@ -1,8 +1,4 @@
 ---
 title: "Terraforce"
-description: "terraforce.us — Ogdens Site"
-
-hero:
-  heading: "Terraforce"
-  lead: "Ogdens Site"
+description: "Terraforce Excavation does foundations, septic, material transport, and dirt work in Billings, Montana, and within about 200 miles of Billings. Call (406) 281-2373."
 ---

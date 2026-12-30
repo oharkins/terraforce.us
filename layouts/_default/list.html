@@ -1,0 +1,38 @@
+{{ define "main" }}
+  <section class="section page-article">
+    <div class="container">
+      <header class="page-head">
+        <p class="eyebrow">{{ site.Params.publicName }}</p>
+        <h1>{{ .Title }}</h1>
+      </header>
+      {{- with .Content }}
+        <div class="prose narrow-prose">{{ . }}</div>
+      {{- end }}
+
+      {{- if eq .Section "services" }}
+        <div class="card-grid">
+          {{- range sort .Pages "Weight" }}
+            <article class="card">
+              <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+              <p>{{ .Description }}</p>
+              <p><a href="{{ .RelPermalink }}">Read more</a></p>
+            </article>
+          {{- end }}
+        </div>
+      {{- else }}
+        <div class="post-list">
+          {{- range .Pages }}
+            <article class="card">
+              <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+              {{- if not .Date.IsZero }}
+                <p class="post-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>
+              {{- end }}
+              <p>{{ .Description }}</p>
+              <p><a href="{{ .RelPermalink }}">Read the post</a></p>
+            </article>
+          {{- end }}
+        </div>
+      {{- end }}
+    </div>
+  </section>
+{{ end }}

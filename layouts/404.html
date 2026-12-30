@@ -1,12 +1,16 @@
 {{ define "main" }}
-  <section class="section section-light">
-    <div class="container">
-      <div class="section-head">
+  <section class="section page-article">
+    <div class="container narrow">
+      <header class="page-head">
         <p class="eyebrow">Page not found</p>
         <h1>This page could not be found</h1>
-        <div class="rule" aria-hidden="true"></div>
-        <p><a href="{{ "/" | relURL }}">Back to {{ site.Title }}</a></p>
-      </div>
+        <p>The address may be mistyped, or the page may have moved. Use the links below to get back to Terraforce Excavation.</p>
+      </header>
+      <ul class="plain-links">
+        <li><a href="{{ "/" | relURL }}">Home</a></li>
+        <li><a href="{{ "/services/" | relURL }}">Services</a></li>
+        <li><a href="{{ "/contact/" | relURL }}">Contact</a></li>
+      </ul>
     </div>
   </section>
 {{ end }}

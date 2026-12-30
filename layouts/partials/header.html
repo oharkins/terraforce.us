@@ -1,11 +1,24 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="{{ cond .IsHome "#top" ("/" | relURL) }}" aria-label="{{ site.Title }} — home">
-      {{ partial "monogram.html" . }}
+    <a class="brand" href="{{ "/" | relURL }}" aria-label="{{ site.Params.publicName | default site.Title }} — home">
+      <img class="brand-logo" src="{{ "images/logo.png" | relURL }}" width="936" height="819" alt="">
       <span class="brand-text">
-        <span class="brand-name">{{ site.Title }}</span>
-        <span class="brand-sub">terraforce.us</span>
+        <span class="brand-name">Terraforce</span>
+        <span class="brand-sub">Excavation</span>
       </span>
     </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        {{- $here := .RelPermalink }}
+        {{- range site.Menus.main }}
+          {{- $url := .URL | relURL }}
+          {{- $active := or (eq $here $url) (and (ne .URL "/") (strings.HasPrefix $here $url)) }}
+          <li>
+            <a href="{{ $url }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+          </li>
+        {{- end }}
+      </ul>
+    </nav>
   </div>
 </header>
