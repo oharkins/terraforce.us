@@ -46,7 +46,7 @@ disableKinds = ['taxonomy', 'term', 'rss']
   [[deployment.targets]]
     name = 'production'
     url = 's3://terraforce.us?region=us-east-1'
-    cloudFrontDistributionID = 'REPLACE_ME'
+    cloudFrontDistributionID = 'E3OPHRVNJZ1ZLD'
 
   [[deployment.matchers]]
     pattern = '^.+\\.(css|js)$'

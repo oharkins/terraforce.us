@@ -52,7 +52,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v4
         with:
           aws-region: us-east-1
-          role-to-assume: arn:aws:iam::ACCOUNT_ID:role/terraforce.us_Deployment_Role
+          role-to-assume: arn:aws:iam::860588163062:role/terraforce.us_Deployment_Role
           role-duration-seconds: 3600
           role-skip-session-tagging: true
 
