@@ -1,11 +1,11 @@
 ---
 title: "Dirt and heavy-equipment work"
-description: "Dirt work and heavy-equipment jobs from Terraforce Excavation in Billings and within about 200 miles."
+description: "Dirt work and heavy-equipment jobs for property owners in Billings and within about 200 miles."
 weight: 40
 ---
 
-Some jobs are dirt work: moving material, opening a site, or running heavy equipment where the ground has to change.
+Not every job is a foundation or a septic tank. Sometimes the ground just has to change: dirt moved, a site opened up, or heavy equipment put to work where the property needs it.
 
-Terraforce Excavation takes dirt work and heavy-equipment jobs in Billings, Montana, and within about 200 miles of Billings. Foundations, septic, and material transport are the named specialties. Other excavation and dirt jobs in that same line of work are in scope too.
+Terraforce Excavation takes that dirt work and heavy-equipment work along with foundations, septic, and material transport. If you need earth moved or a site worked with equipment, that is the same line of work.
 
-Call [(406) 281-2373](tel:+14062812373) and describe the site and what you need done.
+This is available in Billings, Montana, and within about 200 miles of Billings. Call [(406) 281-2373](tel:+14062812373) and describe the property and what you need done.

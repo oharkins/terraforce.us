@@ -3,4 +3,4 @@ title: "Blog"
 description: "Notes from Terraforce Excavation."
 ---
 
-Short notes from Terraforce Excavation. The first post introduces the company and the work it takes on around Billings.
+Notes from Terraforce Excavation about the company and the work we take on around Billings.
