@@ -1,0 +1,18 @@
+{{ define "main" }}
+  <article class="section page-article">
+    <div class="container narrow">
+      <header class="page-head">
+        <p class="eyebrow">{{ site.Params.publicName }}</p>
+        <h1>{{ .Title }}</h1>
+      </header>
+      <div class="contact-block">
+        <p><a class="button" href="{{ site.Params.phoneHref | safeURL }}">Call {{ site.Params.phone }}</a></p>
+        <p class="contact-address">{{ site.Params.address }}</p>
+        {{ partial "hours.html" . }}
+      </div>
+      <div class="prose">
+        {{ .Content }}
+      </div>
+    </div>
+  </article>
+{{ end }}

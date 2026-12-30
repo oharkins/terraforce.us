@@ -4,21 +4,21 @@ Instructions for agents working on the terraforce.us site.
 
 ## What the site is
 
-terraforce.us is Ogdens Site, a static site built with Hugo. The public homepage is intentionally minimal: the site title is Terraforce / terraforce.us. Do not invent a business name, phone number, address, hours, or marketing copy that was not provided.
+terraforce.us is the Terraforce Excavation site, a static site built with Hugo. The public name is Terraforce Excavation. The owner is Ogden Harkins. Published contact details are the owner-provided phone, street address, and hours in `hugo.toml`. Do not invent an email address or other facts that were not provided.
 
 ## How the Hugo site is laid out
 
 | Path | What it is |
 | --- | --- |
 | `hugo.toml` | Site config: title, base URL, params, Hugo deploy target |
-| `content/_index.md` | Homepage copy |
+| `content/` | Page copy for home, services, about, service area, blog, and contact |
 | `layouts/` | HTML templates (`index.html`, `404.html`, `_default/baseof.html`, `partials/`, `robots.txt`) |
 | `assets/css/main.css` | Site stylesheet |
 | `static/favicon.svg` | Favicon |
 | `.github/workflows/hugo-build-deploy-s3.yml` | Build, verify, and deploy workflow |
 | `infra/setup.sh` and `infra/site.yaml` | One-time AWS setup |
 
-Edit homepage text in `content/_index.md`. Edit the title, description, and deploy placeholders in `hugo.toml`. Edit structure in `layouts/`. Edit appearance in `assets/css/main.css`.
+Edit page text under `content/`. Edit the title, description, menus, and deploy placeholders in `hugo.toml`. Edit structure in `layouts/`. Edit appearance in `assets/css/main.css`.
 
 ## Local development
 

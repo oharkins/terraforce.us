@@ -1,0 +1,27 @@
+{{ define "main" }}
+  <article class="section page-article">
+    <div class="container narrow">
+      <header class="page-head">
+        {{- if eq .Section "blog" }}
+          <p class="eyebrow">Blog</p>
+        {{- else if eq .Section "services" }}
+          <p class="eyebrow"><a href="{{ "/services/" | relURL }}">Services</a></p>
+        {{- else }}
+          <p class="eyebrow">{{ site.Params.publicName }}</p>
+        {{- end }}
+        <h1>{{ .Title }}</h1>
+        {{- if and (eq .Section "blog") (not .Date.IsZero) }}
+          <p class="post-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>
+        {{- end }}
+      </header>
+      <div class="prose">
+        {{ .Content }}
+      </div>
+      {{- if eq .Section "services" }}
+        <p class="page-back"><a href="{{ "/services/" | relURL }}">All services</a></p>
+      {{- else if eq .Section "blog" }}
+        <p class="page-back"><a href="{{ "/blog/" | relURL }}">All posts</a></p>
+      {{- end }}
+    </div>
+  </article>
+{{ end }}

@@ -6,8 +6,68 @@ enableRobotsTXT = true
 disableKinds = ['taxonomy', 'term', 'rss']
 
 [params]
-  description = 'terraforce.us — Ogdens Site'
-  themeColor = '#1c2b24'
+  description = 'Terraforce Excavation does foundations, septic, material transport, and dirt work in Billings, Montana, and within 200 miles of Billings.'
+  themeColor = '#111111'
+  publicName = 'Terraforce Excavation'
+  owner = 'Ogden Harkins'
+  serviceArea = 'Billings, Montana, and within 200 miles of Billings'
+  phone = '(406) 281-2373'
+  phoneHref = 'tel:+14062812373'
+  address = '5900 Vandaveer Rd, Billings, MT 59101'
+
+  [[params.hours]]
+    day = 'Monday'
+    times = '7:30 AM–12 AM'
+  [[params.hours]]
+    day = 'Tuesday'
+    times = '12–6:30 AM, 7:30 AM–12 AM'
+  [[params.hours]]
+    day = 'Wednesday'
+    times = '12–6:30 AM, 7:30 AM–12 AM'
+  [[params.hours]]
+    day = 'Thursday'
+    times = '12–6:30 AM, 7:30 AM–12 AM'
+  [[params.hours]]
+    day = 'Friday'
+    times = '12–6:30 AM, 7:30 AM–12 AM'
+  [[params.hours]]
+    day = 'Saturday'
+    times = '12–6:30 AM, 7:30 AM–12 AM'
+  [[params.hours]]
+    day = 'Sunday'
+    times = '12–6:30 AM'
+  [[params.hours]]
+    day = "New Year's Eve"
+    times = 'Hours might differ'
+  [[params.hours]]
+    day = "New Year's Day"
+    times = 'Hours might differ'
+
+[menu]
+  [[menu.main]]
+    name = 'Home'
+    url = '/'
+    weight = 10
+  [[menu.main]]
+    name = 'Services'
+    url = '/services/'
+    weight = 20
+  [[menu.main]]
+    name = 'About'
+    url = '/about/'
+    weight = 30
+  [[menu.main]]
+    name = 'Service area'
+    url = '/service-area/'
+    weight = 40
+  [[menu.main]]
+    name = 'Blog'
+    url = '/blog/'
+    weight = 50
+  [[menu.main]]
+    name = 'Contact'
+    url = '/contact/'
+    weight = 60
 
 [markup.goldmark.renderer]
   unsafe = true
